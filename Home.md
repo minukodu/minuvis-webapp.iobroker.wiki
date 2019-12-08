@@ -12,3 +12,9 @@ for more information read:
 [[Setup|Setup]]
 
 ## german:
+[[Schnellstart|Schnellstart]]
+
+für weitere Infos:
+[[So funktionierts|So funktionierts]]
+
+[[Installation|Installation]]
