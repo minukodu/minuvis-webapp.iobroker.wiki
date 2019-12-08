@@ -11,7 +11,7 @@ for more information read:
 
 [[Setup|Setup]]
 
-## german:
+## deutsch:
 [[Schnellstart|Schnellstart]]
 
 für weitere Infos:
