@@ -1,10 +1,14 @@
-# What you need for a quickstart:
+# quickstart
+## Step 1: What you need
 
 | item          | Description       |
 | ------------- |-------------| 
 | IP-address or name of your ioBroker-installation     | ![IP-Adress ioBroker](images/ipAdress_ioBroker.png) |
 |Port of socketio-Adapter      | 8082 if you use build-in web-adapter <BR> **better**: use own socket-io adapter <https://github.com/ioBroker/ioBroker.socketio> | 
 
-goto [http://builder.minukodu.de/](http://builder.minukodu.de/)
+## Step 2: build your app
+1. goto [http://builder.minukodu.de/](http://builder.minukodu.de/)
+2. type in protocol://ip:port of your ioBroker-installation (see Step 1)
+3. press Button connect, "sucessfully connected" appears 
 
 
