@@ -16,5 +16,8 @@
 8. preview your new app in tab
 9. edit filename and save configuration in ioBroker by pressing save-Button
 
+## Setup your own webapp
+see [[Setup|Setup]]
+
 
 
