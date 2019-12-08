@@ -15,6 +15,7 @@ for more information read:
 [[Schnellstart|Schnellstart]]
 
 für weitere Infos:
+
 [[So funktionierts|So funktionierts]]
 
 [[Installation|Installation]]
